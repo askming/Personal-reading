@@ -89,29 +89,10 @@ _last updated on: 2026-12-31_
 *[Page: 98](https://web.readest.com/o/book/a824c564c5aae9c1fc061a1c439251bc/annotation/frrz1eo?cfi=epubcfi(%2F6%2F36!%2F4%5Bx9780735219571_EPUB-16%5D%2F2%2F114%2C%2F1%3A0%2C%2F1%3A160))*
 
 
-
-> Discuss top priorities
-
-*[Page: 98](https://web.readest.com/o/book/a824c564c5aae9c1fc061a1c439251bc/annotation/f95wzf4?cfi=epubcfi(%2F6%2F36!%2F4%5Bx9780735219571_EPUB-16%5D%2F2%2F116%2F2%2F2%2F2%2C%2F1%3A0%2C%2F1%3A22))*
-
-
-
-> Calibrate what “great” looks like
-
-*[Page: 98](https://web.readest.com/o/book/a824c564c5aae9c1fc061a1c439251bc/annotation/17ue9z2?cfi=epubcfi(%2F6%2F36!%2F4%5Bx9780735219571_EPUB-16%5D%2F2%2F116%2F4%2F2%2F2%2C%2F1%3A0%2C%2F1%3A33))*
-
-
-
-> hare feedback
-
-*[Page: 98](https://web.readest.com/o/book/a824c564c5aae9c1fc061a1c439251bc/annotation/6orlrtk?cfi=epubcfi(%2F6%2F36!%2F4%5Bx9780735219571_EPUB-16%5D%2F2%2F116%2F6%2F2%2F2%2C%2F1%3A1%2C%2F1%3A14))*
-
-
-
-> Reflect on how things are going
-
-*[Page: 98](https://web.readest.com/o/book/a824c564c5aae9c1fc061a1c439251bc/annotation/rrpcofi?cfi=epubcfi(%2F6%2F36!%2F4%5Bx9780735219571_EPUB-16%5D%2F2%2F116%2F8%2F2%2C%2C%2F2%2F3%3A31))*
-
+> - Discuss top priorities
+> - Calibrate what “great” looks like
+> - Share feedback
+> - Reflect on how things are going
 
 
 > Your report should have a clear sense at all times of what your expectations are and where he stands
